@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ALESA POST — Jasa Posting Akun MLBB</title>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header class="top"><a class="brand" href="/">ALESA <span>POST</span></a><nav><a href="#akun">Daftar Akun</a><a href="#cara">Cara Kerja</a><a class="navbtn" href="#post">Post Akun</a></nav></header>
+<main>
+<section class="hero">
+  <div><p class="eyebrow">MARKETPLACE JASA POSTING MLBB</p><h1>Jual akun Mobile Legends dengan <em>lebih mudah.</em></h1>
+  <p class="sub">Pasang iklan akunmu di ALESA POST. Pembayaran jasa posting melalui DOKU, lalu iklan terbit otomatis setelah pembayaran terverifikasi.</p>
+  <div class="actions"><a class="btn primary" href="#post">Mulai Posting</a><a class="btn ghost" href="#akun">Lihat Akun</a></div>
+  <div class="trust"><span>✓ Pembayaran DOKU</span><span>✓ Kontak penjual langsung</span><span>✓ Terbit otomatis</span></div></div>
+  <div class="hero-art"><div class="orb"></div><div class="game-card"><span>MLBB ACCOUNT</span><strong>FIND YOUR<br>BEST ACCOUNT</strong><small>ALESA POST</small></div></div>
+</section>
+<section class="section" id="akun"><div class="section-head"><div><p class="eyebrow">MARKET AKUN</p><h2>Akun Mobile Legends</h2></div><span class="muted" id="count">Memuat akun...</span></div><div class="cards" id="listings"><div class="empty">Memuat daftar akun...</div></div></section>
+<section class="section post-section" id="post"><div class="form-intro"><p class="eyebrow">PASANG IKLAN</p><h2>Posting akunmu</h2><p>Isi data akun dengan benar. Setelah pembayaran jasa posting berhasil, iklan akan muncul di halaman utama.</p><div class="fee-box"><span>Biaya jasa posting</span><strong id="fee">Rp10.000</strong><small>Pembayaran aman melalui halaman checkout DOKU.</small></div></div>
+<form id="postForm" class="form">
+<label>Nickname akun<input name="nickname" required maxlength="80" placeholder="Contoh: Abay ML"></label>
+<label>Rank tertinggi<input name="rank" required placeholder="Contoh: Mythical Glory"></label>
+<label>Harga akun (Rp)<input name="price" type="number" min="1000" required placeholder="Contoh: 500000"></label>
+<label>Link foto akun (opsional)<input name="image_url" type="url" placeholder="https://..."></label>
+<label>Nama penjual<input name="seller_name" required placeholder="Nama kamu"></label>
+<label>WhatsApp penjual<input name="seller_whatsapp" required inputmode="numeric" placeholder="6281234567890"><small>Gunakan kode negara 62, tanpa tanda + atau spasi.</small></label>
+<label class="full">Deskripsi akun<textarea name="description" rows="4" required placeholder="Jelaskan jumlah skin, hero, emblem, dan detail akun lainnya."></textarea></label>
+<p class="notice full">Jangan masukkan password, kode OTP, atau data login akun pada formulir ini. Pastikan kamu berhak menjual akun tersebut.</p>
+<button class="btn primary full" id="payBtn">Bayar & Posting Akun</button><p class="form-message full" id="message"></p>
+</form></section>
+<section class="section how" id="cara"><p class="eyebrow">MUDAH DAN PRAKTIS</p><h2>Cara kerja ALESA POST</h2><div class="steps"><article><b>01</b><h3>Isi data akun</h3><p>Masukkan informasi akun dan nomor WhatsApp penjual.</p></article><article><b>02</b><h3>Bayar jasa posting</h3><p>Selesaikan pembayaran melalui checkout DOKU.</p></article><article><b>03</b><h3>Iklan diterbitkan</h3><p>Setelah notifikasi pembayaran valid diterima, iklan otomatis tampil.</p></article><article><b>04</b><h3>Terima chat pembeli</h3><p>Pembeli menghubungi penjual melalui WhatsApp.</p></article></div></section>
+</main><footer><a class="brand" href="/">ALESA <span>POST</span></a><p>Marketplace jasa posting akun Mobile Legends.</p><small>© <span id="year"></span> ALESA POST</small></footer>
+<script src="/app.js"></script>
+</body></html>
